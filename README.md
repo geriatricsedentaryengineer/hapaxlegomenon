@@ -1,15 +1,15 @@
 # HapaxLegomenon
 
-Turns **University Challenge** episodes on YouTube (e.g. the `@CosmicPumpkin` uploads, which carry the uploader's own accurate English subtitles) into a clean quiz dataset:
+Turns **University Challenge** episodes from YouTube (e.g. [`@CosmicPumpkin`](https://www.youtube.com/@CosmicPumpkin) who uploads with English subtitles) into a clean dataset:
 
 ```
 question,answer
-"From 1838, the radical MP Charles Pelham Villiers proposed annual motions for the reform or repeal of what legislation? Generally favoured by landowners but opposed by manufacturers...",The Corn Laws
+"The nicknames 'Cheesemongers,' 'Cherry Pickers,' 'Bob's Own,' 'The Emperor's Chambermaids,' and 'The Immortals' have been used to describe which groups of men?",Homosexuals
 ```
 
 The CSV has exactly two columns. It contains only pairs whose answer the host accepted or revealed on air. Picture-round and music-round items, and questions nobody got right and the host never answered, are left out.
 
-Everything runs locally on Apple Silicon with an open-weight model. It was developed on a **MacBook Pro M5 Pro with 24 GB** of memory running **Qwen3.8-27B (4-bit MLX)**.
+Tested locally on Apple Silicon (24GB) with **Qwen3.8-27B (4-bit MLX)**. Sample: [S56E18](https://www.youtube.com/watch?v=PRAJjUenlIE) in [uc.csv](https://github.com/geriatricsedentaryengineer/hapaxlegomenon/blob/main/sample/uc.csv)
 
 ---
 
@@ -177,3 +177,13 @@ hapax_work/
 | transcript API `RequestBlocked` / `IpBlocked` | YouTube blocking your IP for the transcript API | handled: falls back to yt-dlp automatically |
 
 If the old single-file script left caches in `uc_work/`, pass `--workdir uc_work` to reuse its cached subtitles and LLM responses. The prompts are unchanged, so the cache still matches.
+
+
+## To add additional thingy (later...)
+- [ ] Include left out questions: picture-round and music-round items, and questions nobody got right and the host never answered.
+- [ ] Try speech diarization
+- [ ] Features to add (tentative): team_name, which_team_answered, which_team_participant_answered, points_scored_after_each_answer/penalty, answered_by_which_team_member, and others...
+
+## License
+
+MIT
