@@ -181,7 +181,7 @@ If the old single-file script left caches in `uc_work/`, pass `--workdir uc_work
 
 ## To add additional thingy (later...)
 - [ ] Include left out questions: picture-round and music-round items, and questions nobody got right and the host never answered.
-- [ ] Try speech diarization
+- [ ] Try speech diarization, yt-dlp for audio extraction
 - [ ] Features to add (tentative): team_name, which_team_answered, which_team_participant_answered, points_scored_after_each_answer/penalty, answered_by_which_team_member, and others...
 
 ## License
